@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="lo">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ຂໍ້ມູນ Dataset PM2.5</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="data" class="theme-aurora ">
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="ambient ambient-three"></div>
+  <header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark">AQ</span><span>PM2.5 Air Lab</span></a>
+  <button class="menu-btn" aria-label="menu">☰</button>
+  <nav class="navlinks">
+    <a href="index.html" data-nav="home">ໜ້າຫຼັກ</a>
+    <a href="predict.html" data-nav="predict">ທຳນາຍ</a>
+    <a href="relationships.html" data-nav="relationships">ຄວາມສຳພັນ</a>
+    <a href="factors.html" data-nav="factors">ປັດໃຈສຳຄັນ</a>
+    <a href="data.html" data-nav="data">ຂໍ້ມູນ</a>
+  </nav>
+</header>
+  <main>
+<section class="page-hero compact-hero reveal">
+  <div>
+    <p class="eyebrow">Dataset Information</p>
+    <h1>ໜ້າຂໍ້ມູນ Dataset</h1>
+    <p class="lead">ອະທິບາຍຂໍ້ມູນທີ່ໃຊ້ໃນໂຄງງານ ຈາກ Beijing Multi-Site Air Quality Dataset ໂດຍເປົ້າໝາຍແມ່ນການທຳນາຍ PM2.5.</p>
+  </div>
+</section>
+<section class="data-overview reveal">
+  <div class="panel data-stat"><span>Rows</span><b id="dataRows">--</b><p>ຈຳນວນແຖວທີ່ໃຊ້ຝຶກໂມເດວ</p></div>
+  <div class="panel data-stat"><span>Target</span><b>PM2.5</b><p>ຄ່າທີ່ຕ້ອງການທຳນາຍ</p></div>
+  <div class="panel data-stat"><span>Features</span><b>13</b><p>ຕົວແປທີ່ໃຊ້ໃນການທຳນາຍ</p></div>
+  <div class="panel data-stat"><span>Model</span><b>ML</b><p>Ridge preview + Extra Trees</p></div>
+</section>
+<section class="section-grid data-section reveal">
+  <div class="panel table-panel">
+    <p class="eyebrow">Column Meaning</p>
+    <h2>ຄວາມໝາຍຂອງຄອລຳນ໌</h2>
+    <div class="responsive-table"><table id="columnsTable"></table></div>
+  </div>
+  <div class="panel info-panel">
+    <p class="eyebrow">PM2.5 Summary</p>
+    <h2>ສະຖິຕິ PM2.5</h2>
+    <div id="pmSummary" class="summary-list"></div>
+    <div class="explain-box">Target คือ PM2.5 ເພາະເປັນຄ່າຝຸ່ນລະອອງຂະໜາດນ້ອຍທີ່ຕ້ອງການຄາດຄະເນ.</div>
+  </div>
+</section>
+<section class="panel table-panel reveal sample-panel">
+  <p class="eyebrow">Sample Rows</p>
+  <h2>ຕົວຢ່າງຂໍ້ມູນ</h2>
+  <div class="responsive-table"><table id="sampleTable"></table></div>
+</section>
+</main>
+  <footer>
+    <b>PM2.5 Air Lab</b>
+    <span>ເວັບສຳລັບການຮຽນຮູ້ ແລະ ການນຳສະເໜີໂຄງງານ Machine Learning</span>
+  </footer>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

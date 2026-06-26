@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="lo">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ຄວາມສຳພັນ PM2.5</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="relationships" class="theme-aurora ">
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="ambient ambient-three"></div>
+  <header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark">AQ</span><span>PM2.5 Air Lab</span></a>
+  <button class="menu-btn" aria-label="menu">☰</button>
+  <nav class="navlinks">
+    <a href="index.html" data-nav="home">ໜ້າຫຼັກ</a>
+    <a href="predict.html" data-nav="predict">ທຳນາຍ</a>
+    <a href="relationships.html" data-nav="relationships">ຄວາມສຳພັນ</a>
+    <a href="factors.html" data-nav="factors">ປັດໃຈສຳຄັນ</a>
+    <a href="data.html" data-nav="data">ຂໍ້ມູນ</a>
+  </nav>
+</header>
+  <main>
+<section class="page-hero compact-hero reveal">
+  <div>
+    <p class="eyebrow">ການວິເຄາະຄວາມສຳພັນ</p>
+    <h1>ໜ້າຄວາມສຳພັນຂໍ້ມູນ</h1>
+    <p class="lead">ໜ້ານີ້ເບິ່ງວ່າຕົວແປໃດມີຄວາມສຳພັນກັບ PM2.5 ຫຼາຍ ໂດຍໃຊ້ correlation ແລະ scatter plot.</p>
+  </div>
+</section>
+<section class="relationship-grid reveal">
+  <div class="panel chart-panel wide">
+    <div class="chart-head">
+      <div><p class="eyebrow">Scatter Plot</p><h2 id="scatterTitle">PM10 ກັບ PM2.5</h2></div>
+      <div class="feature-pills" id="scatterButtons"></div>
+    </div>
+    <canvas id="relationshipScatter" width="920" height="360"></canvas>
+    <p class="note">ຈຸດແຕ່ລະຈຸດແທນຂໍ້ມູນບາງສ່ວນຈາກ dataset. ເສັ້ນແນວໂນ້ມໃຊ້ເພື່ອຊ່ວຍອ່ານທິດທາງຄວາມສຳພັນ.</p>
+  </div>
+  <div class="panel rank-panel">
+    <p class="eyebrow">Correlation</p>
+    <h2>ອັນດັບຄວາມສຳພັນ</h2>
+    <div id="correlationList"></div>
+    <div class="explain-box"><b>ອ່ານຄ່າ:</b> ຄ່າ + ໝາຍເຖິງມີແນວໂນ້ມເພີ່ມພ້ອມກັນ, ຄ່າ - ໝາຍເຖິງມີແນວໂນ້ມສວນທາງ.</div>
+  </div>
+</section>
+<section class="section-grid reveal">
+  <div class="panel insight-panel">
+    <p class="eyebrow">ຜົນທີ່ເຫັນຈາກຂໍ້ມູນ</p>
+    <h2>ຕົວແປທີ່ສຳພັນກັບ PM2.5 ເດັ່ນ</h2>
+    <p id="relationshipSummary" class="lead small-lead"></p>
+  </div>
+  <div class="panel info-panel">
+    <p class="eyebrow">ແຍກໃຫ້ເຂົ້າໃຈ</p>
+    <h2>Correlation ≠ Cause</h2>
+    <p>ຄວາມສຳພັນສູງບອກວ່າຄ່າສອງຢ່າງເຄື່ອນໄປທາງດຽວກັນ ຫຼື ສວນທາງກັນ, ແຕ່ບໍ່ໄດ້ຢືນຢັນສາເຫດ 100%.</p>
+  </div>
+</section>
+</main>
+  <footer>
+    <b>PM2.5 Air Lab</b>
+    <span>ເວັບສຳລັບການຮຽນຮູ້ ແລະ ການນຳສະເໜີໂຄງງານ Machine Learning</span>
+  </footer>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

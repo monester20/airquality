@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="lo">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ທຳນາຍ PM2.5</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="predict" class="theme-aurora ">
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="ambient ambient-three"></div>
+  <header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark">AQ</span><span>PM2.5 Air Lab</span></a>
+  <button class="menu-btn" aria-label="menu">☰</button>
+  <nav class="navlinks">
+    <a href="index.html" data-nav="home">ໜ້າຫຼັກ</a>
+    <a href="predict.html" data-nav="predict">ທຳນາຍ</a>
+    <a href="relationships.html" data-nav="relationships">ຄວາມສຳພັນ</a>
+    <a href="factors.html" data-nav="factors">ປັດໃຈສຳຄັນ</a>
+    <a href="data.html" data-nav="data">ຂໍ້ມູນ</a>
+  </nav>
+</header>
+  <main>
+<section class="page-hero compact-hero reveal">
+  <div>
+    <p class="eyebrow">Prediction Page</p>
+    <h1>ໜ້າທຳນາຍ PM2.5</h1>
+    <p class="lead">ປັບຄ່າຕົວແປດ້ານມົນລະພິດ ເວລາ ແລະ ສະພາບອາກາດ ແລ້ວລະບົບຈະຄຳນວນຄ່າ PM2.5 ໃຫ້ທັນທີ.</p>
+  </div>
+</section>
+<section class="predict-layout reveal">
+  <div class="panel input-panel">
+    <div class="section-title compact">
+      <p class="eyebrow">Input Console</p>
+      <h2>ຄ່າທີ່ໃຊ້ທຳນາຍ</h2>
+      <p>ສາມາດປ້ອນຄ່າໂດຍ slider ໄດ້. ຄ່າເລີ່ມຕົ້ນແມ່ນຄ່າກາງຂອງ dataset.</p>
+    </div>
+    <div class="control-tabs">
+      <button data-filter="all" class="active">ທັງໝົດ</button>
+      <button data-filter="pollution">ມົນລະພິດ</button>
+      <button data-filter="weather">ອາກາດ</button>
+      <button data-filter="time">ເວລາ</button>
+    </div>
+    <div id="controls" class="controls grouped"></div>
+  </div>
+  <aside class="panel result-panel sticky-result">
+    <p class="eyebrow">Live Result</p>
+    <div class="result-gauge">
+      <canvas id="resultGauge" width="320" height="320"></canvas>
+      <div class="gauge-center"><span id="predictionValue">--</span><small>µg/m³</small></div>
+    </div>
+    <div id="categoryBadge" class="category-badge">ລໍຖ້າຄ່າ</div>
+    <p id="resultText" class="result-text">ຜົນທຳນາຍຈະສະແດງຢູ່ນີ້.</p>
+    <div class="mini-cards">
+      <div><b id="riskMain">-</b><span>ລະດັບຄວາມສ່ຽງ</span></div>
+      <div><b id="healthHint">-</b><span>ຄຳແນະນຳ</span></div>
+    </div>
+    <div class="explain-box"><b>ໝາຍເຫດ:</b> ໜ້າ HTML ນີ້ໃຊ້ໂມເດວ Ridge ແບບເບົາໃນ browser. ຖ້າເປີດ <code>app.py</code> ຈະໃຊ້ໂມເດວ Extra Trees ທີ່ແມ່ນກວ່າ.</div>
+  </aside>
+</section>
+</main>
+  <footer>
+    <b>PM2.5 Air Lab</b>
+    <span>ເວັບສຳລັບການຮຽນຮູ້ ແລະ ການນຳສະເໜີໂຄງງານ Machine Learning</span>
+  </footer>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

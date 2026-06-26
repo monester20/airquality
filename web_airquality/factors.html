@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="lo">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ປັດໃຈສຳຄັນ PM2.5</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="factors" class="theme-aurora ">
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="ambient ambient-three"></div>
+  <header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark">AQ</span><span>PM2.5 Air Lab</span></a>
+  <button class="menu-btn" aria-label="menu">☰</button>
+  <nav class="navlinks">
+    <a href="index.html" data-nav="home">ໜ້າຫຼັກ</a>
+    <a href="predict.html" data-nav="predict">ທຳນາຍ</a>
+    <a href="relationships.html" data-nav="relationships">ຄວາມສຳພັນ</a>
+    <a href="factors.html" data-nav="factors">ປັດໃຈສຳຄັນ</a>
+    <a href="data.html" data-nav="data">ຂໍ້ມູນ</a>
+  </nav>
+</header>
+  <main>
+<section class="page-hero compact-hero reveal">
+  <div>
+    <p class="eyebrow">ອະທິບາຍໂມເດວ</p>
+    <h1>ປັດໃຈທີ່ມີຜົນຕໍ່ການທຳນາຍ</h1>
+    <p class="lead">ອີງຈາກ Feature Importance ຂອງໂມເດວ. ຄ່ານີ້ບອກວ່າໂມເດວໃຊ້ຕົວແປໃດໃນການທຳນາຍ PM2.5 ຫຼາຍທີ່ສຸດ.</p>
+  </div>
+</section>
+<section class="factor-layout reveal">
+  <div class="panel large-chart">
+    <div class="chart-head"><div><p class="eyebrow">Feature Importance</p><h2>ກຣາຟປັດໃຈທີ່ໂມເດວໃຊ້ທຳນາຍ</h2></div></div>
+    <canvas id="importanceCanvas" width="930" height="520"></canvas>
+  </div>
+  <div class="panel rank-panel"><p class="eyebrow">ອັນດັບປັດໃຈ</p><h2>ປັດໃຈທີ່ສຳຄັນສຸດ</h2><div id="factorList"></div><p class="note">ເປັນຄ່າທີ່ບອກວ່າໂມເດວໃຊ້ຕົວແປໃດຫຼາຍໃນການທຳນາຍ PM2.5 ບໍ່ແມ່ນຫຼັກຖານສາເຫດ 100%.</p></div>
+</section>
+<section class="section-grid reveal">
+  <div class="panel insight-panel">
+    <p class="eyebrow">ສະຫຼຸບເປັນຄຳເວົ້າ</p>
+    <h2>ປັດໃຈຫຼັກໃນໂມເດວ</h2>
+    <p id="factorSummary" class="lead small-lead"></p>
+  </div>
+  <div class="panel info-panel">
+    <p class="eyebrow">ຄ່າຄວາມແມ່ນຍຳ / ຄ່າຜິດພາດ</p>
+    <h2>ຜົນປະເມີນໂມເດວ</h2>
+    <div class="data-points score-cards">
+      <div><span>R²: ຄວາມແມ່ນຍຳ</span><b id="scoreR2">--</b></div>
+      <div><span>RMSE: ຄ່າຜິດພາດລວມ</span><b id="scoreRMSE">--</b></div>
+      <div><span>MAE: ຄ່າຜິດພາດສະເລ່ຍ</span><b id="scoreMAE">--</b></div>
+    </div>
+    <div class="explain-box">
+      <b>ອ່ານຄ່າແນວໃດ?</b><br>
+      R² ຍິ່ງໃກ້ 1 ຍິ່ງແມ່ນ. RMSE ແລະ MAE ຍິ່ງນ້ອຍຍິ່ງດີ. MAE ໝາຍເຖິງໂມເດວທຳນາຍຜິດສະເລ່ຍປະມານກີ່ µg/m³.
+    </div>
+  </div>
+</section>
+</main>
+  <footer>
+    <b>PM2.5 Air Lab</b>
+    <span>ເວັບສຳລັບການຮຽນຮູ້ ແລະ ການນຳສະເໜີໂຄງງານ Machine Learning</span>
+  </footer>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

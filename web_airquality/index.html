@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="lo">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ການທຳນາຍຄຸນນະພາບອາກາດ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home" class="theme-aurora ">
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="ambient ambient-three"></div>
+  <header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark">AQ</span><span>PM2.5 Air Lab</span></a>
+  <button class="menu-btn" aria-label="menu">☰</button>
+  <nav class="navlinks">
+    <a href="index.html" data-nav="home">ໜ້າຫຼັກ</a>
+    <a href="predict.html" data-nav="predict">ທຳນາຍ</a>
+    <a href="relationships.html" data-nav="relationships">ຄວາມສຳພັນ</a>
+    <a href="factors.html" data-nav="factors">ປັດໃຈສຳຄັນ</a>
+    <a href="data.html" data-nav="data">ຂໍ້ມູນ</a>
+  </nav>
+</header>
+  <main>
+<section class="hero home-hero">
+  <div class="hero-copy reveal">
+    <p class="eyebrow">ລະບົບທຳນາຍຄຸນນະພາບອາກາດ</p>
+    <h1>ການທຳນາຍ<span>ຄຸນນະພາບອາກາດ</span></h1>
+    
+    <div class="hero-actions">
+      <a class="btn primary" href="predict.html">ເລີ່ມທຳນາຍ PM2.5</a>
+      <a class="btn ghost" href="relationships.html">ເບິ່ງຄວາມສຳພັນ</a>
+    </div>
+    <div class="metric-strip">
+      <div><b id="rowsCount">--</b><span>ແຖວຂໍ້ມູນທີ່ໃຊ້ຝຶກ</span></div>
+      <div><b id="modelR2">--</b><span>R² ຄ່າຄວາມແມ່ນຍຳ</span></div>
+      <div><b id="topFactor">--</b><span>ປັດໃຈທີ່ມີຜົນສູງສຸດ</span></div>
+    </div>
+  </div>
+  <div class="hero-visual reveal delay-1">
+    <div class="orb-card">
+      <p class="eyebrow small">ຄ່າຕົວຢ່າງຈາກຄ່າກາງ</p>
+      <div class="gauge-wrap">
+        <canvas id="heroGauge" width="360" height="360"></canvas>
+        <div class="gauge-center"><span id="heroPm">--</span><small>µg/m³</small><em id="heroLevel">ພ້ອມທຳນາຍ</em></div>
+      </div>
+      <div class="chip-cloud"><span>PM10</span><span>CO</span><span>NO2</span><span>ອາກາດ</span><span>ລົມ</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="quick-pages reveal">
+  <a class="page-card" href="predict.html"><strong>01</strong><h2>ທຳນາຍ PM2.5</h2><p>ປ້ອນຄ່າມົນລະພິດ ແລະ ສະພາບອາກາດ ເພື່ອຄາດຄະເນຄ່າ PM2.5.</p></a>
+  <a class="page-card" href="relationships.html"><strong>02</strong><h2>ຄວາມສຳພັນຂໍ້ມູນ</h2><p>ເບິ່ງ scatter plot ແລະ correlation ວ່າຕົວແປໃດສຳພັນກັບ PM2.5.</p></a>
+  <a class="page-card" href="factors.html"><strong>03</strong><h2>ປັດໃຈສຳຄັນ</h2><p>ສະຫຼຸບ Feature Importance ທີ່ໂມເດວໃຊ້ໃນການທຳນາຍ.</p></a>
+  <a class="page-card" href="data.html"><strong>04</strong><h2>ຂໍ້ມູນ Dataset</h2><p>ອະທິບາຍຄວາມໝາຍຂອງຄອລຳນ໌ ແລະ ຕົວຢ່າງຂໍ້ມູນ.</p></a>
+</section>
+
+<section class="section-grid reveal">
+  <div class="panel insight-panel">
+    <p class="eyebrow">ສະຫຼຸບສັ້ນ</p>
+    <h2>ຈຸດເດັ່ນຂອງເວັບ</h2>
+    <ul class="check-list">
+      <li>ທຳນາຍ PM2.5 ຈາກຄ່າ PM10, CO, NO2, SO2, ອາກາດ ແລະ ລົມ.</li>
+      <li>ມີການຈັດລະດັບຄຸນນະພາບອາກາດໃຫ້ເຂົ້າໃຈງ່າຍ.</li>
+      <li>ແຍກຄວາມສຳພັນຂອງຂໍ້ມູນອອກຈາກ Feature Importance ເພື່ອອະທິບາຍງ່າຍ.</li>
+    </ul>
+  </div>
+  <div class="panel mini-ranking">
+    <p class="eyebrow">Top Factors</p>
+    <div id="miniFactorList"></div>
+  </div>
+</section>
+</main>
+  <footer>
+    <b>PM2.5 Air Lab</b>
+    <span>ເວັບສຳລັບການຮຽນຮູ້ ແລະ ການນຳສະເໜີໂຄງງານ Machine Learning</span>
+  </footer>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
